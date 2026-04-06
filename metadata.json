@@ -1,0 +1,5 @@
+{
+  "name": "Judali Burgers & Rock",
+  "description": "The ultimate rock-themed burger experience. Order your favorite premium burgers with a neon-dark aesthetic.",
+  "requestFramePermissions": ["geolocation"]
+}
